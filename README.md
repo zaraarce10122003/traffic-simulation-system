@@ -10,6 +10,10 @@ This project implements a traffic simulation in Java using graph-based routing a
 - Input-based simulation using test data files
 
 ## How to Run
+
+### 1. Compile the project
+Navigate to the `src` folder:
+
 ```bash
+cd src
 javac *.java
-java Driver
